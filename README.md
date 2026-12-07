@@ -17,7 +17,10 @@ Computer Engineering student at **Oklahoma State University** (B.S., May 2027 ·
 | [**pcb-designs**](https://github.com/KiaanDoolabh/pcb-designs) | ±adjustable linear power supply (LM317/LM337) and a GPS/IMU data-logger carrier board | KiCad |
 | [**School-Projects**](https://github.com/KiaanDoolabh/School-Projects) | FPGA tail-light FSM, Raspberry Pi GPIO, Bash tools, Kubernetes, and work in Haskell, Erlang, Prolog, Ruby and Scheme | Various |
 
-**Team work:** [custom-object-detection](https://github.com/KiaanDoolabh/custom-object-detection), a YOLO detector with Jenkins CI/CD. I built the lightsaber dataset pipeline: a web scraper with perceptual-hash de-duplication, hard-negative mining, and a model-assisted label review tool with tests.
+**Team projects:**
+- [custom-object-detection](https://github.com/KiaanDoolabh/custom-object-detection): a YOLO detector with Jenkins CI/CD. I built the lightsaber dataset pipeline: a web scraper with perceptual-hash de-duplication, hard-negative mining, and a model-assisted label review tool with tests.
+- [gps-imu-data-logger](https://github.com/KiaanDoolabh/gps-imu-data-logger): a Pico 2 GPS/IMU data logger. I laid out its [carrier PCB](https://github.com/KiaanDoolabh/pcb-designs).
+- [godot-maze-game](https://github.com/KiaanDoolabh/godot-maze-game): a Godot 4 maze game. I built the collectibles system.
 
 ## Toolbox
 
