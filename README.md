@@ -16,7 +16,7 @@ Computer Engineering student at **Oklahoma State University** (B.S., May 2027 ·
 | [**riscv-single-cycle-cpu**](https://github.com/KiaanDoolabh/riscv-single-cycle-cpu) | Single-cycle RV32I processor that runs every RV32I instruction, checked register by register | SystemVerilog, RISC-V GCC, Vivado |
 | [**numerical-methods-python**](https://github.com/KiaanDoolabh/numerical-methods-python) | From-scratch FFT, cubic splines, root-finding convergence analysis, Sobel edge detection, maze solving | Python, NumPy |
 | [**pcb-designs**](https://github.com/KiaanDoolabh/pcb-designs) | ±adjustable linear power supply (LM317/LM337) and a GPS/IMU data-logger carrier board | KiCad |
-| [**School-Projects**](https://github.com/KiaanDoolabh/School-Projects) | FPGA tail-light FSM, Raspberry Pi GPIO, Bash tools, Kubernetes, and work in Haskell, Erlang, Prolog, Ruby and Scheme | Various |
+| [**portfolio**](https://github.com/KiaanDoolabh/portfolio) | **Everything in one place:** every school and personal project, organized by area | Various |
 
 **Team projects:**
 - [custom-object-detection](https://github.com/KiaanDoolabh/custom-object-detection): a YOLO detector with Jenkins CI/CD. I built the lightsaber dataset pipeline: a web scraper with perceptual-hash de-duplication, hard-negative mining, and a model-assisted label review tool with tests.
