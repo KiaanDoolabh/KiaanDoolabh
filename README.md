@@ -12,6 +12,7 @@ Computer Engineering student at **Oklahoma State University** (B.S., May 2027 ·
 |---|---|---|
 | [**riscv-pipelined-cpu**](https://github.com/KiaanDoolabh/riscv-pipelined-cpu) | 5-stage RV32I pipeline with forwarding, load-use stalls and branch flushing; reaches 300 MHz in Sky90 synthesis, 1.5× the single-cycle core | SystemVerilog, ModelSim, Design Compiler |
 | [**rocket-flight-simulator**](https://github.com/KiaanDoolabh/rocket-flight-simulator) | Desktop app comparing Euler and RK4 rocket trajectories in 2D and 3D, with a step-size study and animated flights | Python, PyQt5, NumPy, Matplotlib |
+| [**horae-prayer-app**](https://github.com/KiaanDoolabh/horae-prayer-app) | Personal project: installable app that works offline, with Supabase sync and scheduled Web Push from a Deno Edge Function ([live demo](https://kiaandoolabh.github.io/horae-prayer-app/)) | JavaScript, Supabase, Deno |
 | [**riscv-single-cycle-cpu**](https://github.com/KiaanDoolabh/riscv-single-cycle-cpu) | Single-cycle RV32I processor that runs every RV32I instruction, checked register by register | SystemVerilog, RISC-V GCC, Vivado |
 | [**numerical-methods-python**](https://github.com/KiaanDoolabh/numerical-methods-python) | From-scratch FFT, cubic splines, root-finding convergence analysis, Sobel edge detection, maze solving | Python, NumPy |
 | [**pcb-designs**](https://github.com/KiaanDoolabh/pcb-designs) | ±adjustable linear power supply (LM317/LM337) and a GPS/IMU data-logger carrier board | KiCad |
